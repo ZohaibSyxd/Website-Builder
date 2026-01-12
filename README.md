@@ -2,11 +2,11 @@
 
 Generate production-ready websites instantly, powered by autonomous AI Agents.
 
-## 🚀 What is SaaS-Builder?
+## 🚀 What is Website Builder?
 
-SaaS-Builder is an AI-native framework designed to transform high-level ideas into fully functional SaaS applications rapidly, effortlessly, and at scale.
+Website Builder is an AI-native framework designed to transform high-level ideas into fully functional websites rapidly, effortlessly, and at scale.
 
-Powered by cutting-edge AI models, SaaS-Builder automatically scaffolds full-stack React apps with Flask backend and SQLite database, built-in authentication, real-time features, complete TypeScript integration, and production-grade database schemas.
+Powered by cutting-edge AI models, Website Builder automatically scaffolds full-stack React apps with Flask backend and SQLite database, built-in authentication, real-time features, complete TypeScript integration, and production-grade database schemas.
 
 ## ✨ Key Features
 
@@ -19,12 +19,12 @@ Powered by cutting-edge AI models, SaaS-Builder automatically scaffolds full-sta
 
 ## 🎥 Project Demo
 
-Watch our project demo to see SaaS-Builder in action:
+Watch our project demo to see Website Builder in action:
 
 [▶️ Watch Demo Video](https://gocodeo-asset.s3.ap-south-1.amazonaws.com/saas-builder.mp4)
 
 See how easily you can:
-- Generate a complete SaaS application from scratch
+- Generate a complete website from scratch
 - Set up authentication and database
 - Deploy your application
 - And much more!
@@ -57,7 +57,7 @@ website-builder init
 
 ### Interactive Setup Flow
 
-Running `saas-builder init` guides you through:
+Running `website-builder init` guides you through:
 
 ✅ **Project Name & Description**
 
@@ -100,7 +100,7 @@ Only one API key (for your chosen model) is required.
 
 ## 🏗️ Behind-the-Scenes Build Steps
 
-The SaaS-Builder CLI handles:
+The Website Builder CLI handles:
 
 | Task | Details |
 |------|---------|
@@ -128,11 +128,11 @@ The SaaS-Builder CLI handles:
 
 ## 🌟 Our Vision
 
-SaaS-Builder aims to revolutionize application development, leveraging advanced AI to automate the creation of full-stack SaaS products, empowering developers to focus purely on innovation and unique business logic.
+Website Builder aims to revolutionize application development, leveraging advanced AI to automate the creation of full-stack websites, empowering developers to focus purely on innovation and unique business logic.
 
 ## 🎯 Our Mission
 
-To build the most intuitive, powerful AI-native SaaS generation framework making software development dramatically faster, simpler, and more creative.
+To build the most intuitive, powerful AI-native website generation framework making software development dramatically faster, simpler, and more creative.
 
 ## 🤝 Contributing
 
@@ -148,10 +148,14 @@ Licensed under MIT – see LICENSE for details.
 
 ## 🔗 Useful Links
 
-- GitHub: [github.com/jatingarg619/saas-builder](https://github.com/jatingarg619/saas-builder)
-- PyPI: [pypi.org/project/saas-builder](https://pypi.org/project/saas-builder)
+- GitHub: [github.com/zohaib/website-builder](https://github.com/zohaib/website-builder)
+- PyPI: [pypi.org/project/website-builder](https://pypi.org/project/website-builder)
 - Documentation: Coming soon!
 
 ⭐ Support the framework by starring the repo!
 
-**SaaS-Builder   SaaS app development reimagined.**
+**Website Builder   website development reimagined.**
+
+---
+
+Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>. All rights reserved.

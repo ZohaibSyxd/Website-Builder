@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 """
 Website Builder CLI - Generate full-stack websites with AI.
 """
@@ -22,7 +25,7 @@ def version_callback(value: bool):
     """Print version information."""
     if value:
         print(Panel.fit(
-            "[bold blue]SaaS-Builder[/bold blue] [yellow]v0.1.0[/yellow]",
+            "[bold blue]Website Builder[/bold blue] [yellow]v0.1.0[/yellow]",
             title="Version",
             border_style="blue",
         ))
@@ -40,7 +43,7 @@ def main(
     ),
 ):
     """
-    SaaS-Builder CLI - Generate full-stack SaaS applications with AI.
+    Website Builder CLI - Generate full-stack websites with AI.
     """
     pass
 

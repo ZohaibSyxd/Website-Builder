@@ -1,5 +1,8 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 """
-Commands for step-by-step building of SaaS applications.
+Commands for step-by-step building of websites.
 """
 import asyncio
 import os

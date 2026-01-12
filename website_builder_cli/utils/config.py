@@ -1,5 +1,8 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 """
-Configuration utilities for the GoCodeo CLI.
+Configuration utilities for the Website Builder CLI.
 """
 import os
 from pathlib import Path

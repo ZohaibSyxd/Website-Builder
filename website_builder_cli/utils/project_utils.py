@@ -1,4 +1,7 @@
-# gocodeo_cli/utils/project_utils.py
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
+# website_builder_cli/utils/project_utils.py
 
 import os
 from pathlib import Path

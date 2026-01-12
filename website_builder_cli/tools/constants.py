@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 # Reference code description template for CRM projects
 CRM_REFERENCE_CODE_DESCRIPTION = """
 The description of the reference code for the CRM project is as follows:

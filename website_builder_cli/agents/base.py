@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 from enum import Enum
 from typing import List, Dict, Optional, Any
 import json
@@ -74,7 +77,7 @@ class BaseAgent:
         except FileNotFoundError:
             raise Exception(f"Template {template_name} not found at {template_path}")
             
-    # Add to gocodeo_cli/agents/base.py
+    # Add to website_builder_cli/agents/base.py
     def format_prompt(self, template_name: str = None, template_content: str = None, **kwargs) -> str:
         """
         Format a prompt template with variables.
@@ -359,7 +362,7 @@ class BaseAgent:
         try:
             resource_path = f"templates/stacks/{zip_name}.zip"
 
-            package = "gocodeo_cli"
+            package = "website_builder_cli"
             
          
             with resources.files(package).joinpath(resource_path).open('rb') as f:

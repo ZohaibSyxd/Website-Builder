@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 import os
 import asyncio
 import platform

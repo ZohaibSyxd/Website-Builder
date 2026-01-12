@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Zohaib Syed <zohaibasim20@gmail.com>
+# All rights reserved.
+
 """
 Service for managing project state throughout the agentic development process.
 """
@@ -27,7 +30,7 @@ class ProjectState:
             project_dir: Path to the project directory
         """
         self.project_dir = project_dir
-        self.state_file = project_dir / ".gocodeo" / "state.json"
+        self.state_file = project_dir / ".website_builder" / "state.json"
         self._state = {
             "name": "",
             "description": "",
@@ -41,8 +44,8 @@ class ProjectState:
             "files": {}
         }
         
-        # Create .gocodeo directory if it doesn't exist
-        (project_dir / ".gocodeo").mkdir(parents=True, exist_ok=True)
+        # Create .website_builder directory if it doesn't exist
+        (project_dir / ".website_builder").mkdir(parents=True, exist_ok=True)
         
         # Load existing state if it exists
         if self.state_file.exists():
