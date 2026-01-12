@@ -17,18 +17,6 @@ Powered by cutting-edge AI models, Website Builder automatically scaffolds full-
 - ⚡ **Real-time Capabilities**: Real-time features via Flask integration
 - 📊 **Automated Database Setup**: Auto-generated SQLite schemas and migrations
 
-## 🎥 Project Demo
-
-Watch our project demo to see Website Builder in action:
-
-[▶️ Watch Demo Video](https://gocodeo-asset.s3.ap-south-1.amazonaws.com/saas-builder.mp4)
-
-See how easily you can:
-- Generate a complete website from scratch
-- Set up authentication and database
-- Deploy your application
-- And much more!
-
 ## 📦 Quick Start
 
 ### Installation
@@ -62,19 +50,23 @@ Running `website-builder init` guides you through:
 ✅ **Project Name & Description**
 
 📋 **Template Selection**
+
 - E-commerce Template
 - SaaS Marketing Template
 - CRM Template
 - Default Template
 
 🧩 **Tech Stack Selection**
+
 - React (UI Only): For frontend-only projects
 - React + Flask + SQLite: For full-stack projects with authentication, data persistence, and real-time features
 
 🔑 **Database Configuration**
+
 - SQLite database auto-setup
 
 🤖 **AI Model Selection**
+
 - Claude 3.7 Sonnet (Anthropic)
 - GPT-4.1 (OpenAI)
 - Gemini 2.5 Pro (Google)
@@ -96,20 +88,18 @@ GOOGLE_API_KEY=your_google_api_key
 
 Only one API key (for your chosen model) is required.
 
-
-
 ## 🏗️ Behind-the-Scenes Build Steps
 
 The Website Builder CLI handles:
 
-| Task | Details |
-|------|---------|
-| Project Initialization | Scaffold React + Flask project with TypeScript integration |
-| Authentication Setup | Integrated Flask Auth with UI & route protection |
-| Database Schema | Automatic SQLite DB setup, models, and migrations |
-| Dependency Installation | npm & pip dependencies and dev environment configuration |
-| Real-time Setup | Native integration of Flask real-time capabilities |
-| Development Server | Auto-start React and Flask dev servers for immediate preview |
+| Task                    | Details                                                      |
+| ----------------------- | ------------------------------------------------------------ |
+| Project Initialization  | Scaffold React + Flask project with TypeScript integration   |
+| Authentication Setup    | Integrated Flask Auth with UI & route protection             |
+| Database Schema         | Automatic SQLite DB setup, models, and migrations            |
+| Dependency Installation | npm & pip dependencies and dev environment configuration     |
+| Real-time Setup         | Native integration of Flask real-time capabilities           |
+| Development Server      | Auto-start React and Flask dev servers for immediate preview |
 
 ## 📝 Example Output
 
